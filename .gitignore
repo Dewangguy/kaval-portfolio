@@ -1,0 +1,13 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# dependensi (tidak ada di proyek ini, jaga-jaga)
+node_modules/
+
+# berkas QA lokal
+*.tmp
